@@ -1,0 +1,25 @@
+# Entornos y secretos
+.env
+backend/.env
+deploy/.env
+
+# Certificados SSL generados
+deploy/nginx/*.crt
+deploy/nginx/*.key
+deploy/nginx/*.pem
+
+# Backups y volúmenes locales
+deploy/backups/
+*.dmp
+*.tar.gz
+
+# Python y entornos virtuales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDEs y sistema
+.vscode/
+.idea/
+.DS_Store
